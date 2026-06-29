@@ -1,0 +1,23 @@
+node_modules/
+
+# Playwright browser profiles can contain cookies, sessions, cache, and login data.
+.playwright-connect-*/
+.playwright-connect-*
+
+# Generated migration/export data.
+*-snapshot.json
+*-missing.json
+*-result.json
+*-export.json
+*-source.json
+*.csv
+
+# Download/output folders.
+downloads/
+output/
+exports/
+
+# Local logs and temporary files.
+*.log
+*.tmp
+.~lock.*

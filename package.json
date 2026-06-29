@@ -1,0 +1,19 @@
+{
+  "name": "amazon-connect-migration",
+  "private": true,
+  "description": "Playwright/API automation for Amazon Connect migration tasks",
+  "scripts": {
+    "download": "node run-browser.js",
+    "download:legacy": "node download-prompts-playwright.js",
+    "export:flows": "node export-connect-flows.js",
+    "migrate:quick-connects": "node migrate-quick-connects.js",
+    "migrate:users": "node migrate-users.js",
+    "import:missing-users": "node import-missing-users.js",
+    "migrate:queues": "node migrate-queues.js",
+    "migrate:agent-statuses": "node migrate-agent-statuses.js",
+    "disable:queues-except": "node disable-queues-except.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
