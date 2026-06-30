@@ -11,6 +11,8 @@ node_modules/
 *-export.json
 *-source.json
 *.csv
+*-passwords.json
+users-new-sft-hope-passwords.json
 
 # Download/output folders.
 downloads/
